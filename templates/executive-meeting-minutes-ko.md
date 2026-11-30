@@ -1,36 +1,36 @@
-# 임원 · 프로젝트 회의록 표준 템플릿 (Minutes of Meeting - MoM)
+# 임원 및 팀 회의록 템플릿 (Executive Minutes of Meeting - MoM)
 
-**회의명:** `[주간 정기 회의 / 프로젝트 스프린트 리뷰]`  
-**일시:** `[YYYY년 MM월 DD일 HH:MM–HH:MM]` (`[60분]`)  
-**장소 / 방식:** `[본사 회의실 A / 하이브리드]`  
-**진행 / 작성:** `[성명]`  
-**참석자:** `[성명 (부서), 성명 (부서), 성명 (부서)]`
+**회의명:** `[주간 경영 회의 / 프로젝트 스프린트 리뷰]`  
+**일시:** `[YYYY-MM-DD | HH:MM–HH:MM KST]` (`[60분]`)  
+**장소 / 형식:** `[대회의실 A / 하이브리드]`  
+**진행 및 기록:** `[이름]`  
+**참석자:** `[이름(직책/팀), 이름(직책/팀), 이름(직책/팀)]`
 
 ---
 
 ## 1. 핵심 요약 (Executive Summary)
-회의의 주요 목적, 핵심 논의 흐름, 최종 합의 방향을 3~5문장으로 압축해 정리합니다. 회의에 불참한 이해관계자도 30초 안에 결론을 파악할 수 있도록 작성하세요.
+회의의 목적, 주요 논의 사항 및 최종 합의 결과를 3~5문장으로 간결하게 정리합니다. 불참자도 30초 만에 전체 결론을 파악할 수 있도록 핵심 위주로 기록하세요.
 
 ---
 
 ## 2. 주요 결정 사항 (Decisions Made)
-- **[예산 · 범위]:** `[합의된 안건 내용]` 최종 승인 (적용일: `[YYYY-MM-DD]`).
-- **[일정 · 마일스톤]:** `[차기 배포/검수]` 목표 일자를 `[YYYY-MM-DD]`로 확정.
+- **[예산 / 기획]:** `[승인된 안건 내용]` 확정 (적용일: `[YYYY-MM-DD]`).
+- **[일정 / 마일스톤]:** `[차기 배포 또는 마일스톤]` 목표일을 `[YYYY-MM-DD]`로 합의.
 
 ---
 
 ## 3. 실행 항목 (Action Items)
-| 번호 | 세부 실행 과제 (완료 기준 포함) | 담당자 | 기한 | 상태 |
+| 번호 | 할 일 (구체적 산출물) | 담당자 | 마감일 | 상태 |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | `[산출물 작성 및 내부 검수 완료]` | `@담당자` | `YYYY-MM-DD` | 진행 중 |
-| 2 | `[관련 부서·파트너사 일정 확정 공유]` | `@담당자` | `YYYY-MM-DD` | 대기 |
-| 3 | `[운영 비용 및 KPI 지표 대조 점검]` | `@담당자` | `YYYY-MM-DD` | 대기 |
+| 1 | `[세부 실행 과제 및 완료 기준]` | `@담당자` | `YYYY-MM-DD` | 진행 중 |
+| 2 | `[유관 부서 또는 고객사 협의 확인]` | `@담당자` | `YYYY-MM-DD` | 대기 |
+| 3 | `[운영 비용 및 일정 리스크 재점검]` | `@담당자` | `YYYY-MM-DD` | 대기 |
 
 ---
 
 ## 4. 미결 안건 및 차기 회의 일정
-- **보류 · 확인 필요 사항:** `[법무/재무 최종 승인 대기 항목]`
-- **차기 회의 일정:** `[YYYY년 MM월 DD일 HH:MM]`
+- **해결 필요 이슈:** `[재무/법무 검토 대기 항목 등]`
+- **다음 회의:** `[YYYY-MM-DD HH:MM]`
 
 ---
-*브라우저에서 바로 편집하고 Word(`.doc`)·Markdown으로 무료 저장하세요: [METRA 무료 MoM 생성기](https://metra-transcripts-ai.web.app/mom-template-generator?utm_source=github&utm_medium=ko_template) · 오프라인 영어 월 300분 무료 & 3시간 화면 꺼짐 녹음 Android 앱: [METRA 한국어 안내](https://metra-transcripts-ai.web.app/ko?utm_source=github&utm_medium=ko_template) / [Google Play](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dko_template)*
+*브라우저에서 바로 작성하고 Word(`.doc`)·Markdown 파일 무료 저장: [METRA 무료 MoM 생성기](https://metra-transcripts-ai.web.app/mom-template-generator?utm_source=github&utm_medium=ko_template) · 오프라인 영어 월 300분 무료 & 3시간 화면 꺼짐 녹음 Android 앱: [METRA 한국어 공식 안내](https://metra-transcripts-ai.web.app/ko?utm_source=github&utm_medium=ko_template) / [Google Play](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dko_template)*

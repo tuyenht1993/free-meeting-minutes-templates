@@ -1,5 +1,6 @@
 # Free Executive Meeting Minutes (MoM) Templates — 8 Languages
 
+[![Release](https://img.shields.io/badge/Release-v2.0-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.0)
 [![Templates](https://img.shields.io/badge/MoM_Templates-21_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-21-templates--8-languages)
 [![Languages](https://img.shields.io/badge/Languages-8_Locales-059669?style=flat-square)](https://metra-transcripts-ai.web.app/)
 [![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-MoM_Generator_%26_ROI-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/mom-template-generator)
@@ -55,6 +56,12 @@ Curated, copy-ready Markdown templates for **boardroom syncs, confidential consu
 - **300 free offline English mins/month** via **METRA On-Device Engine** (Airplane Mode safe — zero call bots joining calls).
 - **Up to 3 hours continuous screen-off recording** (30m Free · 90m Standard · 180m Pro) with far-field mic boost & AC noise calibration.
 - **Audio Import & Structured 5-Part MoM** across `.m4a`/`.mp3`/`.wav`/`.aac` files in 8 languages via **METRA Super Intelligence**, bilingual code-switching & Ask AI Copilot (Pro), plus 1-tap Word (`.docx`), PDF & Markdown export.
+
+### Why Offline-First Beats Cloud Call Bots
+
+![Cloud Call Bots vs METRA Offline Android](https://metra-transcripts-ai.web.app/assets/campaigns/cloud-bots-vs-metra-offline.jpg)
+
+Cloud call bots inject visible attendees into confidential Zoom/Meet rooms and drop words when boardroom Wi-Fi dips. METRA runs discreetly on your Android device via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks: [METRA vs Otter.ai](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
 
 ### Architecture Whitepaper, Verticals & Comparisons
 - **Whitepaper & Academic:** [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android)

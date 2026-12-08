@@ -1,27 +1,30 @@
 # Free Executive Meeting Minutes (MoM) Templates — 8 Languages
 
 [![Release](https://img.shields.io/badge/Release-v2.0-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.0)
-[![Templates](https://img.shields.io/badge/MoM_Templates-21_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-21-templates--8-languages)
+[![Templates](https://img.shields.io/badge/MoM_Templates-23_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-23-templates--8-languages)
 [![Languages](https://img.shields.io/badge/Languages-8_Locales-059669?style=flat-square)](https://metra-transcripts-ai.web.app/)
 [![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-MoM_Generator_%26_ROI-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/mom-template-generator)
 [![Offline Android](https://img.shields.io/badge/METRA_Android-300m%2Fmo_Offline_Free-7C3AED?style=flat-square)](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dtemplates_badge)
 
 ![METRA Offline-First Privacy & Executive MoM Architecture](https://metra-transcripts-ai.web.app/assets/campaigns/security-offline-architecture.jpg)
 
-Curated, copy-ready Markdown templates for **boardroom syncs, confidential consulting steering committees, legal & medical privacy sessions, university lectures, qualitative thesis research, incident postmortems, engineering ADRs, podcast interviews, audio-to-MoM workflows, client discovery, HR interviews, and financial budget sign-offs** across **8 languages** (`21` templates · zero login required).
+Curated, copy-ready Markdown templates for **boardroom syncs, closed-loop Agenda-to-MoM workflows, confidential consulting steering committees, legal & medical privacy sessions, university lectures, qualitative thesis research, incident postmortems, engineering ADRs, podcast interviews, audio-to-MoM workflows, client discovery, HR interviews, and financial budget sign-offs** across **8 languages** (`23` templates · zero login required).
 
 ### Quick Language Jump
 [English](https://metra-transcripts-ai.web.app/) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [日本語](https://metra-transcripts-ai.web.app/ja) · [한국어](https://metra-transcripts-ai.web.app/ko) · [Español](https://metra-transcripts-ai.web.app/es) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [Français](https://metra-transcripts-ai.web.app/fr) · [简体中文](https://metra-transcripts-ai.web.app/zh)
 
 ### Free Interactive Browser Tools (Maintained by Starlit Studio)
+- [**Meeting Agenda & Timebox Builder →**](https://metra-transcripts-ai.web.app/meeting-agenda-builder) *(Wall-clock slots + live countdown timer + 1-click `.doc`/Zalo/Markdown export)*
 - [**Free MoM Template Generator →**](https://metra-transcripts-ai.web.app/mom-template-generator) *(Live preview + 1-click `.doc`, Markdown, and Slack/Zalo export)*
 - [**Meeting Cost & MoM Time-Saved Calculator →**](https://metra-transcripts-ai.web.app/meeting-cost-calculator) *(Payroll cost + yearly note-taking hours saved in USD / VNĐ)*
 - [**Interactive METRA Plan Recommender →**](https://metra-transcripts-ai.web.app/#pricing) *(Match Free / Standard / Pro by meeting frequency & session duration)*
 - [**5-Industry Visual MoM Hub (VN) →**](https://metra-transcripts-ai.web.app/mau-bien-ban-cuoc-hop)
 
+![METRA Free Meeting Agenda & Timebox Builder](https://metra-transcripts-ai.web.app/assets/campaigns/meeting-agenda-builder.jpg)
+
 ---
 
-## Complete Template Directory (21 Templates · 8 Languages)
+## Complete Template Directory (23 Templates · 8 Languages)
 
 | Language | Template | Best For |
 | :--- | :--- | :--- |
@@ -33,11 +36,13 @@ Curated, copy-ready Markdown templates for **boardroom syncs, confidential consu
 | English | [Consulting Client Steering Committee MoM](templates/consulting-client-steering-committee-mom-en.md) | Confidential advisory engagements, scope sign-offs & risk logs |
 | English | [University Lecture & Seminar Notes](templates/university-lecture-seminar-notes-en.md) | College/MBA lectures, exam review & study action tracking |
 | English | [Qualitative Thesis & Field Interview Log](templates/thesis-research-interview-log-en.md) | Ethical academic research, verbatim excerpts & thematic coding |
+| English | [Closed-Loop Executive Agenda → MoM Template](templates/executive-agenda-to-mom-closed-loop-en.md) | Timeboxed pre-meeting agenda paired with Decisions & MoM handoff |
 | Tiếng Việt | [Biên bản Cuộc họp Giao ban Tuần](templates/bien-ban-cuoc-hop-giao-ban-vi.md) | Họp điều hành, vận hành, kinh doanh tại Việt Nam |
 | Tiếng Việt | [Biên bản Phỏng vấn Ứng viên (HR)](templates/hr-candidate-interview-mom-vi.md) | Đánh giá ứng viên, chốt nhận xét & quyết định tuyển dụng |
 | Tiếng Việt | [Biên bản Họp Ngân sách & Tài chính](templates/bien-ban-hop-ngan-sach-tai-chinh-vi.md) | Phê duyệt ngân sách, đối soát chi phí & ký duyệt P&L |
 | Tiếng Việt | [Checklist Chuyển File Ghi Âm Sang MoM](templates/audio-file-to-mom-conversion-checklist-vi.md) | Bóc băng file `.m4a`/`.mp3`/`.wav`/`.aac` thành biên bản Word/PDF |
 | Tiếng Việt | [Biên bản Pháp chế, Luật sư & Hội chẩn Bảo mật](templates/bien-ban-lam-viec-phap-che-tu-van-vi.md) | Rà soát hợp đồng NDA, tư vấn pháp lý & hội chẩn chuyên môn |
+| Tiếng Việt | [Lịch Trình Họp (Agenda) Khép Kín Sang Biên Bản (MoM)](templates/lich-trinh-hop-den-bien-ban-mom-vi.md) | Chia khung giờ chống họp lan man & chốt ngay biên bản MoM |
 | EN / VN Bilingual | [Bilingual Agile Sprint Review](templates/bilingual-agile-sprint-review.md) | Global/offshore product & engineering sprints mixing EN/VN |
 | EN / VN Bilingual | [Engineering ADR & Tech Sync Checklist](templates/engineering-adr-decision-checklist-bilingual.md) | Architecture Decision Records, trade-off reviews & rollouts |
 | 日本語 | [エグゼクティブ議事録テンプレート (日本語)](templates/executive-meeting-minutes-ja.md) | 経営会議・定例プロジェクト進行・決定事項管理 |

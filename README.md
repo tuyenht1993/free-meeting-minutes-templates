@@ -1,14 +1,14 @@
 # Free Executive Meeting Minutes (MoM) Templates — 8 Languages
 
 [![Release](https://img.shields.io/badge/Release-v2.0-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.0)
-[![Templates](https://img.shields.io/badge/MoM_Templates-23_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-23-templates--8-languages)
+[![Templates](https://img.shields.io/badge/MoM_Templates-25_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-25-templates--8-languages)
 [![Languages](https://img.shields.io/badge/Languages-8_Locales-059669?style=flat-square)](https://metra-transcripts-ai.web.app/)
 [![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-MoM_Generator_%26_ROI-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/mom-template-generator)
 [![Offline Android](https://img.shields.io/badge/METRA_Android-300m%2Fmo_Offline_Free-7C3AED?style=flat-square)](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dtemplates_badge)
 
 ![METRA Offline-First Privacy & Executive MoM Architecture](https://metra-transcripts-ai.web.app/assets/campaigns/security-offline-architecture.jpg)
 
-Curated, copy-ready Markdown templates for **boardroom syncs, closed-loop Agenda-to-MoM workflows, confidential consulting steering committees, legal & medical privacy sessions, university lectures, qualitative thesis research, incident postmortems, engineering ADRs, podcast interviews, audio-to-MoM workflows, client discovery, HR interviews, and financial budget sign-offs** across **8 languages** (`23` templates · zero login required).
+Curated, copy-ready Markdown templates for **boardroom syncs, bilingual EN–VN customer support escalations, product discovery interviews, closed-loop Agenda-to-MoM workflows, confidential consulting steering committees, legal & medical privacy sessions, university lectures, qualitative thesis research, incident postmortems, engineering ADRs, podcast interviews, audio-to-MoM workflows, client discovery, HR interviews, and financial budget sign-offs** across **8 languages** (`25` templates · zero login required).
 
 ### Quick Language Jump
 [English](https://metra-transcripts-ai.web.app/) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [日本語](https://metra-transcripts-ai.web.app/ja) · [한국어](https://metra-transcripts-ai.web.app/ko) · [Español](https://metra-transcripts-ai.web.app/es) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [Français](https://metra-transcripts-ai.web.app/fr) · [简体中文](https://metra-transcripts-ai.web.app/zh)
@@ -24,7 +24,7 @@ Curated, copy-ready Markdown templates for **boardroom syncs, closed-loop Agenda
 
 ---
 
-## Complete Template Directory (23 Templates · 8 Languages)
+## Complete Template Directory (25 Templates · 8 Languages)
 
 | Language | Template | Best For |
 | :--- | :--- | :--- |
@@ -45,6 +45,8 @@ Curated, copy-ready Markdown templates for **boardroom syncs, closed-loop Agenda
 | Tiếng Việt | [Lịch Trình Họp (Agenda) Khép Kín Sang Biên Bản (MoM)](templates/lich-trinh-hop-den-bien-ban-mom-vi.md) | Chia khung giờ chống họp lan man & chốt ngay biên bản MoM |
 | EN / VN Bilingual | [Bilingual Agile Sprint Review](templates/bilingual-agile-sprint-review.md) | Global/offshore product & engineering sprints mixing EN/VN |
 | EN / VN Bilingual | [Engineering ADR & Tech Sync Checklist](templates/engineering-adr-decision-checklist-bilingual.md) | Architecture Decision Records, trade-off reviews & rollouts |
+| EN / VN Bilingual | [Bilingual Customer Support Escalation MoM](templates/bilingual-customer-support-escalation-mom-en-vi.md) | Mixed EN–VN client incident reviews, SLA tracking & engineering fixes |
+| EN / VN Bilingual | [Bilingual Product Discovery & User Interview Log](templates/bilingual-product-discovery-user-interview-en-vi.md) | Verbatim code-switching user quotes, pain scoring & PM insights |
 | 日本語 | [エグゼクティブ議事録テンプレート (日本語)](templates/executive-meeting-minutes-ja.md) | 経営会議・定例プロジェクト進行・決定事項管理 |
 | 한국어 | [경영진·프로젝트 회의록 템플릿 (한국어)](templates/executive-meeting-minutes-ko.md) | 임원 회의 · 주간 스프린트 · 실행 항목 추적 |
 | Español | [Plantilla de Acta de Reunión Ejecutiva (Español)](templates/acta-reunion-ejecutiva-es.md) | Comités de dirección, proyectos y seguimiento de acuerdos |
@@ -64,9 +66,11 @@ Curated, copy-ready Markdown templates for **boardroom syncs, closed-loop Agenda
 
 ### Why Offline-First Beats Cloud Call Bots
 
+![Bilingual EN-VN Code-Switching Meeting Notes](https://metra-transcripts-ai.web.app/assets/campaigns/bilingual-meeting-notes-vietnam-english.jpg)
+
 ![Cloud Call Bots vs METRA Offline Android](https://metra-transcripts-ai.web.app/assets/campaigns/cloud-bots-vs-metra-offline.jpg)
 
-Cloud call bots inject visible attendees into confidential Zoom/Meet rooms and drop words when boardroom Wi-Fi dips. METRA runs discreetly on your Android device via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks: [METRA vs Otter.ai](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
+Cloud call bots inject visible attendees into confidential Zoom/Meet rooms and drop words when boardroom Wi-Fi dips. METRA runs discreetly on your Android device via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks & deep guides: [Bilingual EN–VN Code-Switching Guide](https://metra-transcripts-ai.web.app/bilingual-meeting-notes-vietnam-english) · [METRA vs Otter.ai](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
 
 ### Architecture Whitepaper, Verticals & Comparisons
 - **Whitepaper & Academic:** [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android)

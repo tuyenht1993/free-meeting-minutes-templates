@@ -1,19 +1,20 @@
 # Free Executive Meeting Minutes (MoM) Templates — 8 Languages
 
 [![Release](https://img.shields.io/badge/Release-v2.2-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.2)
-[![Templates](https://img.shields.io/badge/MoM_Templates-39_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-39-templates--8-languages)
+[![Templates](https://img.shields.io/badge/MoM_Templates-43_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-43-templates--8-languages)
 [![Languages](https://img.shields.io/badge/Languages-8_Locales-059669?style=flat-square)](https://metra-transcripts-ai.web.app/)
-[![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-7_Zero_Login_Tools-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/speaker-diarization-transcript-cleaner)
+[![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-8_Zero_Login_Tools-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/bilingual-glossary-builder)
 [![Offline Android](https://img.shields.io/badge/METRA_Android-300m%2Fmo_Offline_Free-7C3AED?style=flat-square)](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dtemplates_badge)
 
-![METRA Transcript Speaker Label & Timestamp Cleaner](https://metra-transcripts-ai.web.app/assets/campaigns/speaker-diarization-transcript-cleaner.jpg)
+![METRA Multilingual Meeting Glossary & Acronym Extractor](https://metra-transcripts-ai.web.app/assets/campaigns/bilingual-glossary-builder.jpg)
 
-Curated, copy-ready Markdown templates for **media/podcast post-production cue logs, Vietnam construction site/HSE syncs, QA bug triage war-rooms, enterprise sales QBR mutual action plans, boardroom syncs, cross-team dependencies, board audit follow-ups, agency client retainers, university lab/thesis syncs, vendor procurement negotiations, hardware-free field interviews, VN project NDA compliance, bilingual HR calibration, on-call incident handovers, bilingual EN–VN sprint capacity planning, customer support escalations, product discovery interviews, closed-loop Agenda-to-MoM workflows, consulting steering committees, legal & medical privacy sessions, university lectures, qualitative thesis research, incident postmortems, engineering ADRs, audio-to-MoM workflows, and financial budget sign-offs** across **8 languages** (`39` templates · zero login required).
+Curated, copy-ready Markdown templates for **fintech risk & regulatory committees, legal counsel & witness prep (bot-free NDA), Japanese incident postmortems (日本語), Spanish B2B sales KPI reviews (Español), media/podcast post-production cue logs, Vietnam construction site/HSE syncs, QA bug triage war-rooms, enterprise sales QBR mutual action plans, boardroom syncs, cross-team dependencies, board audit follow-ups, agency client retainers, university lab/thesis syncs, vendor procurement negotiations, bilingual HR calibration, engineering ADRs, and financial sign-offs** across **8 languages** (`43` templates · zero login required).
 
-### Quick Language Jump
-[English](https://metra-transcripts-ai.web.app/) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [日本語](https://metra-transcripts-ai.web.app/ja) · [한국어](https://metra-transcripts-ai.web.app/ko) · [Español](https://metra-transcripts-ai.web.app/es) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [Français](https://metra-transcripts-ai.web.app/fr) · [简体中文](https://metra-transcripts-ai.web.app/zh)
+### Quick Language & Regional Jump
+[English](https://metra-transcripts-ai.web.app/) · [日本語トップ](https://metra-transcripts-ai.web.app/ja) · [日本語オフライン議事録ガイド](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [한국어](https://metra-transcripts-ai.web.app/ko) · [Español](https://metra-transcripts-ai.web.app/es) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [Français](https://metra-transcripts-ai.web.app/fr) · [简体中文](https://metra-transcripts-ai.web.app/zh)
 
 ### Free Interactive Browser Tools (Maintained by Starlit Studio — Zero Sign-Up)
+- [**Multilingual Meeting Glossary & Acronym Extractor →**](https://metra-transcripts-ai.web.app/bilingual-glossary-builder) *(Global EN/JA/VI UI · auto-extract acronyms & CamelCase terms · export UTF-8 Excel `.csv`, Word `.doc`, Markdown & Slack/Teams)*
 - [**Transcript Speaker Label & Timestamp Cleaner →**](https://metra-transcripts-ai.web.app/speaker-diarization-transcript-cleaner) *(Bulk-rename `Speaker 1/2`, merge consecutive turns, strip VN/EN fillers & export UTF-8 Word `.doc`, SubRip `.srt`, Zalo, or Markdown locally)*
 - [**Meeting Action Item & Owner Follow-Up Tracker →**](https://metra-transcripts-ai.web.app/meeting-action-item-tracker) *(Assign `P0–P2` owners, autosave locally & export UTF-8 Excel `.csv`, Word `.doc`, Zalo, or Markdown)*
 - [**Offline Meeting Privacy & NDA/PDPA/GDPR Checklist →**](https://metra-transcripts-ai.web.app/offline-meeting-privacy-checklist) *(10-point compliance scorer `0–100` + risk fixes + 1-click `.doc`/Zalo/Markdown export)*
@@ -24,17 +25,19 @@ Curated, copy-ready Markdown templates for **media/podcast post-production cue l
 - [**Interactive METRA Plan Recommender →**](https://metra-transcripts-ai.web.app/#pricing) *(Match Free / Standard / Pro by meeting frequency & session duration)*
 - [**5-Industry Visual MoM Hub (VN) →**](https://metra-transcripts-ai.web.app/mau-bien-ban-cuoc-hop)
 
-![METRA Action Item & Owner Follow-Up Tracker](https://metra-transcripts-ai.web.app/assets/campaigns/meeting-action-item-tracker.jpg)
+![METRA Offline AI Meeting Notes for Japanese Conference Rooms](https://metra-transcripts-ai.web.app/assets/campaigns/ja-offline-gijiroku-android.jpg)
 
 ---
 
-## Complete Template Directory (39 Templates · 8 Languages)
+## Complete Template Directory (43 Templates · 8 Languages)
 
 | Language | Template | Best For |
 | :--- | :--- | :--- |
 | English | [Executive Boardroom MoM](templates/executive-boardroom-mom-en.md) | Leadership syncs, weekly ops, client sign-offs |
 | English | [Quarterly Business Review (QBR) MoM](templates/quarterly-business-review-qbr-en.md) | SaaS/B2B QBRs, KPI alignment & renewal plans |
 | English | [Enterprise Sales QBR & Mutual Action Plan (MAP)](templates/sales-qbr-mutual-action-plan-en.md) | Account renewals, ROI metrics, expansion risks & shared close timelines |
+| English | [Fintech Risk, AML & Regulatory Compliance Committee MoM](templates/fintech-risk-compliance-committee-mom-en.md) | Financial KRI audits, vendor DPAs & NDA risk governance |
+| English | [Confidential Legal Counsel & Witness Prep Log](templates/legal-witness-deposition-prep-mom-en.md) | Bot-free attorney-client work-product notes & factual exhibit chronologies |
 | English | [B2B Client Discovery Call MoM](templates/b2b-client-discovery-mom-en.md) | Sales discovery, scoping & mutual action plans |
 | English | [Podcast & Expert Interview Notes](templates/podcast-expert-interview-notes-en.md) | Founder interviews, user research & editorial capture |
 | English | [Media & Podcast Post-Production Cue Log](templates/media-podcast-post-production-cue-log-en.md) | Podcast editors, YouTube studios, speaker diarization & `.srt` handoff |
@@ -50,6 +53,14 @@ Curated, copy-ready Markdown templates for **media/podcast post-production cue l
 | English | [Cross-Team Dependency & Action Tracker MoM](templates/cross-team-dependency-action-tracker-en.md) | Multi-squad critical path blockers, single-owner handoffs & release gates |
 | English | [Agency Client Retainer Monthly Review MoM](templates/agency-client-retainer-review-mom-en.md) | Retainer hours burndown, campaign KPI lift & scope addendum approvals |
 | English | [Executive Board & Audit Action Follow-Up MoM](templates/board-audit-action-followup-mom-en.md) | Audit committee finding closures, board resolutions & compliance logs |
+| 日本語 | [エグゼクティブ議事録テンプレート (日本語)](templates/executive-meeting-minutes-ja.md) | 経営会議・定例プロジェクト進行・決定事項管理 |
+| 日本語 | [システム障害ポストモーテム＆週次開発定例 議事録 (日本語)](templates/incident-postmortem-weekly-sync-ja.md) | SRE障害振り返り・根本原因分析・再発防止Action Items管理 |
+| Español | [Plantilla de Acta de Reunión Ejecutiva (Español)](templates/acta-reunion-ejecutiva-es.md) | Comités de dirección, proyectos y seguimiento de acuerdos |
+| Español | [Acta de Reunión de Ventas B2B y Revisión de KPIs (Español)](templates/acta-reunion-ventas-b2b-kpi-es.md) | Revisión comercial, objeciones B2B y compromisos de cierre |
+| 한국어 | [경영진·프로젝트 회의록 템플릿 (한국어)](templates/executive-meeting-minutes-ko.md) | 임원 회의 · 주간 스프린트 · 실행 항목 추적 |
+| Deutsch | [Ergebnisprotokoll-Vorlage (Deutsch)](templates/ergebnisprotokoll-meeting-de.md) | Geschäftsführung, Projektsteuerung & Aufgabenverfolgung |
+| Français | [Modèle de Compte-Rendu de Réunion (Français)](templates/compte-rendu-reunion-fr.md) | Comités de direction, points projet & plans d'actions |
+| 简体中文 | [会议纪要标准模板 (简体中文)](templates/meeting-minutes-template-zh.md) | 项目例会、高管决策及跨部门行动项追踪 |
 | Tiếng Việt | [Biên bản Cuộc họp Giao ban Tuần](templates/bien-ban-cuoc-hop-giao-ban-vi.md) | Họp điều hành, vận hành, kinh doanh tại Việt Nam |
 | Tiếng Việt | [Biên bản Giao ban Công trường Xây dựng & HSE](templates/bien-ban-giao-ban-cong-truong-xay-dung-vi.md) | Họp chỉ huy trưởng, tiến độ hạng mục, vật tư, an toàn HSE & nhà thầu |
 | Tiếng Việt | [Biên bản Phỏng vấn Ứng viên (HR)](templates/hr-candidate-interview-mom-vi.md) | Đánh giá ứng viên, chốt nhận xét & quyết định tuyển dụng |
@@ -65,12 +76,6 @@ Curated, copy-ready Markdown templates for **media/podcast post-production cue l
 | EN / VN Bilingual | [Bilingual Agile Sprint Capacity Planning MoM](templates/sprint-capacity-planning-mom-bilingual-en-vi.md) | Team PTO capacity matrix, buffer allocation & sprint goal sign-off |
 | EN / VN Bilingual | [Bilingual HR Performance Calibration & C&B MoM](templates/bilingual-hr-performance-calibration-mom-en-vi.md) | Rating distribution, promotion approvals & strict PII protection |
 | EN / VN Bilingual | [University Lab & Thesis Weekly Sync (Việt–Anh)](templates/university-lab-thesis-weekly-sync-vi-en.md) | Advisor verbatim feedback, NCKH action tracking & thesis defense prep |
-| 日本語 | [エグゼクティブ議事録テンプレート (日本語)](templates/executive-meeting-minutes-ja.md) | 経営会議・定例プロジェクト進行・決定事項管理 |
-| 한국어 | [경영진·프로젝트 회의록 템플릿 (한국어)](templates/executive-meeting-minutes-ko.md) | 임원 회의 · 주간 스프린트 · 실행 항목 추적 |
-| Español | [Plantilla de Acta de Reunión Ejecutiva (Español)](templates/acta-reunion-ejecutiva-es.md) | Comités de dirección, proyectos y seguimiento de acuerdos |
-| Deutsch | [Ergebnisprotokoll-Vorlage (Deutsch)](templates/ergebnisprotokoll-meeting-de.md) | Geschäftsführung, Projektsteuerung & Aufgabenverfolgung |
-| Français | [Modèle de Compte-Rendu de Réunion (Français)](templates/compte-rendu-reunion-fr.md) | Comités de direction, points projet & plans d'actions |
-| 简体中文 | [会议纪要标准模板 (简体中文)](templates/meeting-minutes-template-zh.md) | 项目例会、高管决策及跨部门行动项追踪 |
 
 ---
 
@@ -90,10 +95,10 @@ Curated, copy-ready Markdown templates for **media/podcast post-production cue l
 
 ![Cloud Call Bots vs METRA Offline Android](https://metra-transcripts-ai.web.app/assets/campaigns/cloud-bots-vs-metra-offline.jpg)
 
-Cloud call bots inject visible attendees into confidential Zoom/Meet rooms, web-only file uploaders queue `.m4a`/`.mp3` files without live mobile capture, and dedicated pocket dongles add ~$159 upfront hardware cost. METRA runs discreetly on the Android phone you already carry via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture, 420 MB audio import (Pro), and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks & deep guides: [Transcript Speaker Cleaner (.doc/.srt)](https://metra-transcripts-ai.web.app/speaker-diarization-transcript-cleaner) · [METRA vs Notta & Good Tape](https://metra-transcripts-ai.web.app/metra-vs-notta-and-goodtape-audio-import) · [Action Item Tracker](https://metra-transcripts-ai.web.app/meeting-action-item-tracker) · [Ghi Âm Bài Giảng ĐH (VN)](https://metra-transcripts-ai.web.app/best-meeting-minutes-app-students-lecturers-vietnam) · [NDA Privacy Checklist](https://metra-transcripts-ai.web.app/offline-meeting-privacy-checklist) · [METRA vs PLAUD Note](https://metra-transcripts-ai.web.app/metra-vs-plaud-note) · [Audio Time & Battery Estimator](https://metra-transcripts-ai.web.app/audio-transcription-time-estimator) · [Bilingual EN–VN Guide](https://metra-transcripts-ai.web.app/bilingual-meeting-notes-vietnam-english) · [METRA vs Otter.ai](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
+Cloud call bots inject visible attendees into confidential Zoom/Meet rooms, web-only file uploaders queue `.m4a`/`.mp3` files without live mobile capture, and dedicated pocket dongles add ~$159 upfront hardware cost. METRA runs discreetly on the Android phone you already carry via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture, 420 MB audio import (Pro), and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks & deep guides: [Multilingual Glossary Builder](https://metra-transcripts-ai.web.app/bilingual-glossary-builder) · [AndroidオフラインAI議事録完全ガイド (日本語)](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Transcript Speaker Cleaner (.doc/.srt)](https://metra-transcripts-ai.web.app/speaker-diarization-transcript-cleaner) · [METRA vs Notta & Good Tape](https://metra-transcripts-ai.web.app/metra-vs-notta-and-goodtape-audio-import) · [Action Item Tracker](https://metra-transcripts-ai.web.app/meeting-action-item-tracker) · [NDA Privacy Checklist](https://metra-transcripts-ai.web.app/offline-meeting-privacy-checklist) · [METRA vs PLAUD Note](https://metra-transcripts-ai.web.app/metra-vs-plaud-note) · [Audio Time & Battery Estimator](https://metra-transcripts-ai.web.app/audio-transcription-time-estimator) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
 
-### Architecture Whitepaper, Verticals & Comparisons
-- **Whitepaper & Academic:** [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android) · [App Ghi Âm Bài Giảng ĐH 3h (VN)](https://metra-transcripts-ai.web.app/best-meeting-minutes-app-students-lecturers-vietnam)
+### Architecture Whitepaper, Regional Guides & Comparisons
+- **Regional Pillars & Academic:** [AndroidオフラインAI議事録ガイド (日本語)](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android) · [App Ghi Âm Bài Giảng ĐH 3h (VN)](https://metra-transcripts-ai.web.app/best-meeting-minutes-app-students-lecturers-vietnam)
 - **Confidential Verticals:** [Bot-Free AI Notes for Consultants (EN)](https://metra-transcripts-ai.web.app/ai-meeting-notes-for-consultants) · [Biên Bản Bảo Mật Cho Luật Sư, Pháp Chế & Y Tế (VN)](https://metra-transcripts-ai.web.app/bien-ban-hop-y-te-luat-su)
 - **Comparisons:** [METRA vs Notta & Good Tape (Audio Import)](https://metra-transcripts-ai.web.app/metra-vs-notta-and-goodtape-audio-import) · [METRA vs PLAUD Note (2026)](https://metra-transcripts-ai.web.app/metra-vs-plaud-note) · [METRA vs Otter.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta (2026)](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai)
 - **Workflows:** [Best Offline Voice Recorder on Android (EN)](https://metra-transcripts-ai.web.app/best-offline-voice-recorder-android) · [Cách Chuyển File Ghi Âm Thành Văn Bản (VN)](https://metra-transcripts-ai.web.app/cach-chuyen-file-ghi-am-thanh-van-ban) · [Offline AI Meeting Notes](https://metra-transcripts-ai.web.app/offline-ai-meeting-notes-android) · [Biên Bản Họp AI (VN)](https://metra-transcripts-ai.web.app/bien-ban-cuoc-hop-ai) · [Ghi Âm Tắt Màn Hình 3 Giờ (VN)](https://metra-transcripts-ai.web.app/ghi-am-tat-man-hinh-android)

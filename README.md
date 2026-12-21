@@ -1,17 +1,26 @@
 # Free Executive Meeting Minutes (MoM) Templates — 8 Languages
 
-[![Release](https://img.shields.io/badge/Release-v2.4-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.4)
-[![Templates](https://img.shields.io/badge/MoM_Templates-59_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-59-templates--8-languages)
+[![Release](https://img.shields.io/badge/Release-v2.5-10B981?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates/releases/tag/v2.5)
+[![Templates](https://img.shields.io/badge/MoM_Templates-63_Templates-4F46E5?style=flat-square)](https://github.com/tuyenht1993/free-meeting-minutes-templates#complete-template-directory-63-templates--8-languages)
 [![Languages](https://img.shields.io/badge/Languages-8_Locales-059669?style=flat-square)](https://metra-transcripts-ai.web.app/)
 [![Free Browser Tools](https://img.shields.io/badge/Free_Web_Tools-11_Zero_Login_Tools-0D9488?style=flat-square)](https://metra-transcripts-ai.web.app/meeting-bitrate-storage-planner)
 [![Offline Android](https://img.shields.io/badge/METRA_Android-300m%2Fmo_Offline_Free-7C3AED?style=flat-square)](https://play.google.com/store/apps/details?id=com.meetingtranscripts.app&referrer=utm_source%3Dgithub%26utm_medium%3Dtemplates_badge)
 
-![METRA Meeting Audio Bitrate, Storage and FFmpeg Planner](https://metra-transcripts-ai.web.app/assets/campaigns/meeting-bitrate-storage-planner.jpg)
+![METRA vs Tactiq and Fathom Offline Android Comparison](https://metra-transcripts-ai.web.app/assets/campaigns/metra-vs-tactiq-and-fathom-android.jpg)
 
-Curated, copy-ready Markdown templates for **venture pitch & due diligence committees, Japanese customer QBR reviews (日本語), Korean executive OKR/KPI reviews (한국어), German vendor contract negotiations (Deutsch), supply chain S&OP reviews, Spanish medical/legal committees (LOPDGDD/RGPD), bilingual Chinese R&D reviews (简体中文), Vietnamese project kickoff & risk logs (Tiếng Việt), ISO 27001 / SOC 2 security reviews, French RGPD steering committees (Français), fintech risk committees, and engineering ADRs** across **8 languages** (`59` templates · zero login required).
+Curated, copy-ready Markdown templates for **venture pitch & due diligence committees, Japanese customer QBR reviews (日本語), Korean executive OKR/KPI reviews (한국어), German vendor contract negotiations (Deutsch), supply chain S&OP reviews, Spanish medical/legal committees (LOPDGDD/RGPD), bilingual Chinese R&D reviews (简体中文), Vietnamese project kickoff & risk logs (Tiếng Việt), ISO 27001 / SOC 2 security reviews, French RGPD steering committees (Français), fintech risk committees, and engineering ADRs** across **8 languages** (`63` templates · zero login required · Release `v2.5`).
+
+### Zero-Friction 1-Command Quickstart
+```bash
+# Download all 63 MIT templates (shallow clone — takes ~1 second)
+git clone --depth 1 https://github.com/tuyenht1993/free-meeting-minutes-templates.git
+
+# Or grab a single template instantly without cloning
+curl -LO https://raw.githubusercontent.com/tuyenht1993/free-meeting-minutes-templates/main/templates/enterprise-procurement-vendor-evaluation-mom-en.md
+```
 
 ### Quick Language & Regional Jump
-[English](https://metra-transcripts-ai.web.app/) · [한국어](https://metra-transcripts-ai.web.app/ko) · [한국어 오프라인 가이드](https://metra-transcripts-ai.web.app/ko/offline-hoeuirok-android) · [Español](https://metra-transcripts-ai.web.app/es) · [Guía Offline ES (LOPDGDD)](https://metra-transcripts-ai.web.app/es/app-grabar-reuniones-offline-android) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [DSGVO Leitfaden (DE)](https://metra-transcripts-ai.web.app/de/dsgvo-offline-meeting-protokoll-android) · [日本語](https://metra-transcripts-ai.web.app/ja) · [日本語オフラインガイド](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Français](https://metra-transcripts-ai.web.app/fr) · [Guide RGPD Hors Ligne (FR)](https://metra-transcripts-ai.web.app/fr/compte-rendu-reunion-hors-ligne-android) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [简体中文](https://metra-transcripts-ai.web.app/zh)
+[English](https://metra-transcripts-ai.web.app/) · [한국어](https://metra-transcripts-ai.web.app/ko) · [한국어 오프라인 가이드](https://metra-transcripts-ai.web.app/ko/offline-hoeuirok-android) · [Español](https://metra-transcripts-ai.web.app/es) · [Guía Offline ES (LOPDGDD)](https://metra-transcripts-ai.web.app/es/app-grabar-reuniones-offline-android) · [Deutsch](https://metra-transcripts-ai.web.app/de) · [DSGVO Leitfaden (DE)](https://metra-transcripts-ai.web.app/de/dsgvo-offline-meeting-protokoll-android) · [日本語](https://metra-transcripts-ai.web.app/ja) · [日本語オフラインガイド](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Français](https://metra-transcripts-ai.web.app/fr) · [Guide RGPD Hors Ligne (FR)](https://metra-transcripts-ai.web.app/fr/compte-rendu-reunion-hors-ligne-android) · [Tiếng Việt](https://metra-transcripts-ai.web.app/vi) · [简体中文](https://metra-transcripts-ai.web.app/zh) · [中文离线指南](https://metra-transcripts-ai.web.app/zh/android-lixian-huiyi-jilu)
 
 ### Free Interactive Browser Tools (Maintained by Starlit Studio — Zero Sign-Up)
 - [**Meeting Audio Bitrate, Storage & FFmpeg Shrink Planner →**](https://metra-transcripts-ai.web.app/meeting-bitrate-storage-planner) *(Global EN/FR/VI UI · M4A/Opus/MP3/FLAC/WAV sizing · `80/220/420 MB` tier cap check · live copyable offline FFmpeg command + `.doc`/UTF-8 `.csv` export)*
@@ -28,11 +37,11 @@ Curated, copy-ready Markdown templates for **venture pitch & due diligence commi
 - [**Interactive METRA Plan Recommender →**](https://metra-transcripts-ai.web.app/#pricing) *(Match Free / Standard / Pro by meeting frequency & session duration)*
 - [**5-Industry Visual MoM Hub (VN) →**](https://metra-transcripts-ai.web.app/mau-bien-ban-cuoc-hop)
 
-![METRA France RGPD Offline Android Meeting Guide](https://metra-transcripts-ai.web.app/assets/campaigns/fr-compte-rendu-reunion-hors-ligne-android.jpg)
+![METRA Offline AI Meeting Notes Guide for Simplified Chinese](https://metra-transcripts-ai.web.app/assets/campaigns/zh-android-lixian-huiyi-jilu.jpg)
 
 ---
 
-## Complete Template Directory (59 Templates · 8 Languages)
+## Complete Template Directory (63 Templates · 8 Languages)
 
 | Language | Template | Best For |
 | :--- | :--- | :--- |
@@ -56,6 +65,7 @@ Curated, copy-ready Markdown templates for **venture pitch & due diligence commi
 | English | [Closed-Loop Executive Agenda → MoM Template](templates/executive-agenda-to-mom-closed-loop-en.md) | Timeboxed pre-meeting agenda paired with Decisions & MoM handoff |
 | English | [Engineering On-Call Incident Handover MoM](templates/on-call-incident-handover-mom-en.md) | SRE shift handovers, active severity logs & flag expiration ownership |
 | English | [Vendor Procurement & Contract Negotiation MoM](templates/vendor-procurement-negotiation-mom-en.md) | Commercial concessions, DPA zero-training terms & legal redlines |
+| English | [Enterprise Procurement & Vendor Evaluation Committee MoM](templates/enterprise-procurement-vendor-evaluation-mom-en.md) | Weighted RFP scoring, zero-training DPA gate & TCO sign-off |
 | English | [Hardware-Free Executive Field Interview MoM](templates/hardware-free-executive-field-interview-mom-en.md) | Low-signal plant/site walkthroughs captured discreetly on Android |
 | English | [Cross-Team Dependency & Action Tracker MoM](templates/cross-team-dependency-action-tracker-en.md) | Multi-squad critical path blockers, single-owner handoffs & release gates |
 | English | [Agency Client Retainer Monthly Review MoM](templates/agency-client-retainer-review-mom-en.md) | Retainer hours burndown, campaign KPI lift & scope addendum approvals |
@@ -63,9 +73,11 @@ Curated, copy-ready Markdown templates for **venture pitch & due diligence commi
 | Deutsch | [Ergebnisprotokoll-Vorlage (Deutsch)](templates/ergebnisprotokoll-meeting-de.md) | Geschäftsführung, Projektsteuerung & Aufgabenverfolgung |
 | Deutsch | [DSGVO-konformes Projekt-, Risiko- & Ergebnisprotokoll (Deutsch)](templates/dsgvo-projekt-risiko-protokoll-de.md) | DACH Compliance-Ausschüsse, Risikologs & bot-freie Betriebsratssitzungen |
 | Deutsch | [Lieferanten- & Vertragsverhandlung Protokoll (Deutsch)](templates/lieferanten-vertragsverhandlung-protokoll-de.md) | Einkauf, AVV/Zero-Training-Klauseln & bot-freie Vertragsrunden |
+| Deutsch | [Betriebsrat- & DSGVO-Compliance-Protokoll (Deutsch)](templates/works-council-betriebsrat-compliance-protokoll-de.md) | Mitbestimmung, Datenschutz ohne Cloud-Bot & Fristenverfolgung |
 | 日本語 | [エグゼクティブ議事録テンプレート (日本語)](templates/executive-meeting-minutes-ja.md) | 経営会議・定例プロジェクト進行・決定事項管理 |
 | 日本語 | [システム障害ポストモーテム＆週次開発定例 議事録 (日本語)](templates/incident-postmortem-weekly-sync-ja.md) | SRE障害振り返り・根本原因分析・再発防止Action Items管理 |
 | 日本語 | [顧客QBR・導入成果レビュー 議事録 (日本語)](templates/customer-qbr-onboarding-review-ja.md) | CSM導入効果検証・更新提案・セキュリティ合意管理 |
+| 日本語 | [四半期経営会議・取締役会 議事録 (日本語)](templates/quarterly-management-board-mom-ja.md) | KPI/P&L実績レビュー・投資決議・コンプライアンス報告 |
 | 한국어 | [경영진·프로젝트 회의록 템플릿 (한국어)](templates/executive-meeting-minutes-ko.md) | 임원 회의 · 주간 스프린트 · 실행 항목 추적 |
 | 한국어 | [애자일 스프린트 회고 및 장애 대응 회의록 (한국어)](templates/agile-sprint-retro-incident-mom-ko.md) | 프로덕트/개발 조직 KPT 회고 · 기술 부채 · 재발 방지 액션 관리 |
 | 한국어 | [경영진 분기별 OKR·KPI 리뷰 회의록 (한국어)](templates/executive-quarterly-okr-kpi-review-ko.md) | 분기별 RAG 스코어링 · 자원 재배치 · PIPA/NDA 보안 회의 |
@@ -79,6 +91,7 @@ Curated, copy-ready Markdown templates for **venture pitch & due diligence commi
 | 简体中文 | [会议纪要标准模板 (简体中文)](templates/meeting-minutes-template-zh.md) | 项目例会、高管决策及跨部门行动项追踪 |
 | 简体中文 | [跨国双语研发架构评审与行动项纪要 (简体中文)](templates/bilingual-rd-review-action-mom-zh.md) | 架构冻结评审、Android 性能指标及中英双语责任追踪 |
 | 简体中文 | [出海企业双语市场复盘纪要 (简体中文)](templates/overseas-bilingual-market-review-zh.md) | 区域渠道增长复盘、中英术语表与本地化阻塞行动项 |
+| 简体中文 | [跨部门 OKR 周会同步与阻塞清除纪要 (简体中文)](templates/cross-team-okr-weekly-sync-zh.md) | KR进度红黄绿灯、跨团队依赖矩阵与资源协调决议 |
 | Tiếng Việt | [Biên bản Cuộc họp Giao ban Tuần](templates/bien-ban-cuoc-hop-giao-ban-vi.md) | Họp điều hành, vận hành, kinh doanh tại Việt Nam |
 | Tiếng Việt | [Biên Bản Kick-Off Dự Án & Quản Trị Rủi Ro (VN)](templates/bien-ban-kickoff-du-an-quan-tri-rui-ro-vi.md) | Phạm vi RACI, ma trận rủi ro P0–P2 & họp kín bảo mật PDPA |
 | Tiếng Việt | [Biên bản Giao ban Công trường Xây dựng & HSE](templates/bien-ban-giao-ban-cong-truong-xay-dung-vi.md) | Họp chỉ huy trưởng, tiến độ hạng mục, vật tư, an toàn HSE & nhà thầu |
@@ -117,7 +130,7 @@ Curated, copy-ready Markdown templates for **venture pitch & due diligence commi
 Cloud call bots inject visible attendees into confidential Zoom/Meet rooms, web-only file uploaders queue `.m4a`/`.mp3` files without live mobile capture, and dedicated pocket dongles add ~$159 upfront hardware cost. METRA runs discreetly on the Android phone you already carry via **METRA On-Device Engine** (300 free offline English mins/mo, Airplane Mode ready) with persistent 3-hour screen-off capture, 420 MB audio import (Pro), and clean Word/PDF minutes via **METRA Super Intelligence**. See full benchmarks & deep guides: [METRA vs tl;dv & Read AI](https://metra-transcripts-ai.web.app/metra-vs-tldv-and-read-ai) · [한국어 오프라인 가이드](https://metra-transcripts-ai.web.app/ko/offline-hoeuirok-android) · [Follow-Up Email/Zalo Generator](https://metra-transcripts-ai.web.app/meeting-follow-up-email-zalo-generator) · [Guía Offline ES (LOPDGDD)](https://metra-transcripts-ai.web.app/es/app-grabar-reuniones-offline-android) · [QBR & OKR Scorecard Builder](https://metra-transcripts-ai.web.app/executive-quarterly-okr-review-builder) · [DSGVO Offline-Protokolle (DE)](https://metra-transcripts-ai.web.app/de/dsgvo-offline-meeting-protokoll-android) · [Multilingual Glossary Builder](https://metra-transcripts-ai.web.app/bilingual-glossary-builder) · [AndroidオフラインAI議事録完全ガイド (日本語)](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Offline Security Whitepaper](https://metra-transcripts-ai.web.app/security-offline-architecture).
 
 ### Architecture Whitepaper, Regional Guides & Comparisons
-- **Regional Pillars & Academic:** [Guide RGPD Hors Ligne (Français)](https://metra-transcripts-ai.web.app/fr/compte-rendu-reunion-hors-ligne-android) · [한국어 오프라인 AI 회의록 가이드](https://metra-transcripts-ai.web.app/ko/offline-hoeuirok-android) · [Guía Offline ES (España / LATAM)](https://metra-transcripts-ai.web.app/es/app-grabar-reuniones-offline-android) · [DSGVO Offline-Protokolle (Deutsch)](https://metra-transcripts-ai.web.app/de/dsgvo-offline-meeting-protokoll-android) · [AndroidオフラインAI議事録ガイド (日本語)](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android) · [App Ghi Âm Bài Giảng ĐH 3h (VN)](https://metra-transcripts-ai.web.app/best-meeting-minutes-app-students-lecturers-vietnam)
+- **Regional Pillars & Academic:** [Android 离线 AI 会议纪要指南 (简体中文)](https://metra-transcripts-ai.web.app/zh/android-lixian-huiyi-jilu) · [Guide RGPD Hors Ligne (Français)](https://metra-transcripts-ai.web.app/fr/compte-rendu-reunion-hors-ligne-android) · [한국어 오프라인 AI 회의록 가이드](https://metra-transcripts-ai.web.app/ko/offline-hoeuirok-android) · [Guía Offline ES (España / LATAM)](https://metra-transcripts-ai.web.app/es/app-grabar-reuniones-offline-android) · [DSGVO Offline-Protokolle (Deutsch)](https://metra-transcripts-ai.web.app/de/dsgvo-offline-meeting-protokoll-android) · [AndroidオフラインAI議事録ガイド (日本語)](https://metra-transcripts-ai.web.app/ja/offline-gijiroku-android) · [Offline-First Security Architecture Whitepaper (EN)](https://metra-transcripts-ai.web.app/security-offline-architecture) · [3h Offline Lecture Notes on Android (EN)](https://metra-transcripts-ai.web.app/academic-lecture-notes-android) · [App Ghi Âm Bài Giảng ĐH 3h (VN)](https://metra-transcripts-ai.web.app/best-meeting-minutes-app-students-lecturers-vietnam)
 - **Confidential Verticals:** [Bot-Free AI Notes for Consultants (EN)](https://metra-transcripts-ai.web.app/ai-meeting-notes-for-consultants) · [Biên Bản Bảo Mật Cho Luật Sư, Pháp Chế & Y Tế (VN)](https://metra-transcripts-ai.web.app/bien-ban-hop-y-te-luat-su)
-- **Comparisons:** [METRA vs tl;dv & Read AI (2026)](https://metra-transcripts-ai.web.app/metra-vs-tldv-and-read-ai) · [METRA vs Notta & Good Tape (Audio Import)](https://metra-transcripts-ai.web.app/metra-vs-notta-and-goodtape-audio-import) · [METRA vs PLAUD Note (2026)](https://metra-transcripts-ai.web.app/metra-vs-plaud-note) · [METRA vs Otter.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta (2026)](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai)
+- **Comparisons:** [METRA vs Tactiq & Fathom (2026)](https://metra-transcripts-ai.web.app/metra-vs-tactiq-and-fathom-android) · [METRA vs tl;dv & Read AI (2026)](https://metra-transcripts-ai.web.app/metra-vs-tldv-and-read-ai) · [METRA vs Notta & Good Tape (Audio Import)](https://metra-transcripts-ai.web.app/metra-vs-notta-and-goodtape-audio-import) · [METRA vs PLAUD Note (2026)](https://metra-transcripts-ai.web.app/metra-vs-plaud-note) · [METRA vs Otter.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-otter-ai) · [METRA vs Notta (2026)](https://metra-transcripts-ai.web.app/metra-vs-notta) · [METRA vs Fireflies.ai (2026)](https://metra-transcripts-ai.web.app/metra-vs-fireflies-ai)
 - **Workflows:** [Best Offline Voice Recorder on Android (EN)](https://metra-transcripts-ai.web.app/best-offline-voice-recorder-android) · [Cách Chuyển File Ghi Âm Thành Văn Bản (VN)](https://metra-transcripts-ai.web.app/cach-chuyen-file-ghi-am-thanh-van-ban) · [Offline AI Meeting Notes](https://metra-transcripts-ai.web.app/offline-ai-meeting-notes-android) · [Biên Bản Họp AI (VN)](https://metra-transcripts-ai.web.app/bien-ban-cuoc-hop-ai) · [Ghi Âm Tắt Màn Hình 3 Giờ (VN)](https://metra-transcripts-ai.web.app/ghi-am-tat-man-hinh-android)
